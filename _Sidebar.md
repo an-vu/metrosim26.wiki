@@ -1,0 +1,3 @@
+- [Home](https://github.com/an-vu/metrosim26/wiki)
+- [FAQ](https://github.com/an-vu/metrosim26/wiki/FAQ)
+- [Setup](https://github.com/an-vu/metrosim26#readme)
